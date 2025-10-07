@@ -144,6 +144,8 @@ export interface User {
 export interface Media {
   id: string;
   alt: string;
+  user?: (string | null) | User;
+  language?: ('en' | 'fr' | 'es' | 'de' | 'it' | 'pt' | 'ru' | 'zh' | 'ja' | 'ko') | null;
   updatedAt: string;
   createdAt: string;
   url?: string | null;
@@ -241,6 +243,8 @@ export interface UsersSelect<T extends boolean = true> {
  */
 export interface MediaSelect<T extends boolean = true> {
   alt?: T;
+  user?: T;
+  language?: T;
   updatedAt?: T;
   createdAt?: T;
   url?: T;
